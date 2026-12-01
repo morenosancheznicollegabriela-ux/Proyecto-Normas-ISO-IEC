@@ -18,3 +18,121 @@ body {
         center/cover no-repeat;
     color: white;
 }
+.navbar {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+    padding: 25px 10%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+.navbar h2,
+footer h2 {
+    font-size: 30px;
+    color: white;
+}
+.navbar h2 span,
+footer h2 span {
+    color: #ff8b38;
+}
+.navbar ul {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    justify-content: end;
+    gap: 25px;
+    list-style: none;
+}
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+.navbar a:hover {
+    color: #ff8b38;
+}
+.hero-content {
+    max-width: 650px;
+    padding: 100px 10%;
+}
+.hero-content h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+.hero-content p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    color: #eee;
+}
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border: 2px solid #ff8b38;
+    color: white;
+    background-color: #ff8b38;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+.btn:hover {
+    background-color: transparent;
+    color: #ff8b38;
+}
+.social {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+    padding: 25px 10%;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+.social h3 {
+    font-size: 20px;
+    color: #333;
+}
+.social p {
+    color: #777;
+    font-size: 14px;
+}
+.social-icons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: end;
+    gap: 15px;
+    color: #ff8b38;
+    font-weight: bold;
+}
+.ISO33000 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    justify-items: center;
+    gap: 50px;
+    padding: 65px 10%;
+}
+.ISO33000 img {
+    width: 100%;
+    max-width: 450px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.ISO33000 div {
+    width: 100%;
+    line-height: 1.8;
+    text-align: left;
+}
+.ISO33000 h2 {
+    color: #ff8b38;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+.ISO33000 h3 {
+    margin: 15px 0;
+    color: #444;
+}
+.ISO33000 p {
+    margin-bottom: 18px;
+    color: #666;
+}
